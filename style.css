@@ -1,0 +1,234 @@
+/* Importando uma fonte moderna do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh; /* garante altura total da tela */
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: #222;
+    padding: 15px 0;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+.menu li {
+    margin: 0 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: #ff9800;
+}
+
+/* Conteúdo principal */
+main {
+    flex: 1; /* empurra o rodapé para baixo */
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+main h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #222;
+}
+
+main p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+/* Estilizando listas */
+main ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+main ul li {
+    background: #fff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+/* Bloco com e-mail direto */
+.contato-direto {
+    margin: 20px auto;
+    padding: 15px;
+    max-width: 500px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    font-size: 1.1em;
+}
+
+.contato-direto a {
+    color: #ff9800;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contato-direto a:hover {
+    text-decoration: underline;
+}
+
+/* Formulário mais organizado */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 20px auto 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+label {
+    margin-top: 10px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+
+input, textarea, button {
+    margin-top: 5px;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    width: 100%;
+}
+
+button {
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+button:hover {
+    background-color: #ff9800;
+}
+
+
+/* Rodapé fixado no final */
+footer {
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: auto;
+}
+
+/* Banner de destaque */
+.banner {
+    background: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80') no-repeat center center;
+    background-size: cover;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+/* Camada escura em cima da imagem (melhora a leitura do texto) */
+.banner::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+/* Texto dentro do banner */
+.banner-texto {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-texto h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.banner-texto p {
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+/* Lista de projetos no portfólio */
+.projetos {
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    max-width: 700px;
+    display: grid;
+    gap: 20px;
+}
+
+/* Cada item vira um card */
+.projetos li {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* Efeito hover */
+.projetos li:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Links dentro dos cards */
+.projetos a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    font-size: 1.1em;
+    display: block;
+}
+
+/* Descrição menor embaixo do título */
+.projetos span {
+    display: block;
+    margin-top: 8px;
+    color: #555;
+    font-size: 0.95em;
+}
